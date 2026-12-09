@@ -2,7 +2,7 @@
 
 An Arduino-based automated medication dispensing prototype developed as a team engineering project at NYU Tandon School of Engineering in Spring 2026.
 
-![PillPort Prototype](real_image.jpg)
+![PillPort Prototype](irl_version.jpg)
 
 ## Project Overview
 
