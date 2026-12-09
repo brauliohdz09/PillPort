@@ -58,7 +58,7 @@ The firmware uses a state-based architecture to manage user input, medication sc
 
 ## Source Code
 
-[View Arduino Firmware](Final_PillPort_Code.ino)
+[View Arduino Firmware](final_pillport_code.ino)
 
 ## Engineering Experience
 
